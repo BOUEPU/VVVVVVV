@@ -1,0 +1,6 @@
+{
+  "name": "Le Pacte Contribuable",
+  "description": "Portail citoyen de transparence fiscale au Maroc : comprendre l'impôt, suivre les dépenses publiques 2025, participer et effectuer ses démarches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
